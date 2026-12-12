@@ -2,4 +2,3 @@ node_modules/
 *.log
 .DS_Store
 upstream/zcode
-config.bat
